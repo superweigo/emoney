@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796195101|9370379';
+const CACHE_VERSION = '1796201542|7198604';
 /** @type {string} */
 const CACHE_PREFIX = 'EMONEY-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;

@@ -1,6 +1,6 @@
-// EMONEY Phase 25 Network-First Service Worker (prevents stale index.pck on iPad Safari!)
+// EMONEY Phase 27 Network-First Service Worker (prevents stale index.pck on iPad Safari!)
 const CACHE_PREFIX = 'EMONEY-sw-cache-';
-const CACHE_NAME = CACHE_PREFIX + 'p25-network-first';
+const CACHE_NAME = CACHE_PREFIX + 'p27-network-first';
 const OFFLINE_URL = 'index.offline.html';
 
 self.addEventListener('install', (event) => {
